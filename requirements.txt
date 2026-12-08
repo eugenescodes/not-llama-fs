@@ -4,9 +4,9 @@ annotated-types==0.7.0 ; python_version >= "3.10" and python_version < "4.0" \
 anthropic==0.27.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:9a86671376d376c4e75981a5dc2dc9c81f8e277b38e9240b3c0a7f574b4cc2a6 \
     --hash=sha256:c6e73035e910b3ff3f52853b15b42c5e99bf649ce0b510bd491a2c4befeda694
-anyio==4.4.0 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:5aadc6a1bbb7cdb0bede386cac5e2940f5e2ff3aa20277e991cf028e0585ce94 \
-    --hash=sha256:c1b2d8f46a8a812513012e1107cb0e68c17159a7a594208005a57dc776e1bdc7
+anyio==4.14.2 ; python_version >= "3.10" and python_version < "4.0" \
+    --hash=sha256:9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494 \
+    --hash=sha256:cfa139f3ed1a23ee8f88a145ddb5ac7605b8bbfd8592baacd7ce3d8bb4313c7f
 asciitree==0.3.3 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:4aa4b9b649f85e3fcb343363d97564aa1fb62e249677f2e18a96765145cc0f6e
 certifi==2024.6.2 ; python_version >= "3.10" and python_version < "4.0" \
