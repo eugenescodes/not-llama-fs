@@ -115,9 +115,9 @@ exceptiongroup==1.2.1 ; python_version >= "3.10" and python_version < "3.11" \
 filelock==3.14.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:43339835842f110ca7ae60f1e1c160714c5a6afd15a2873419ab185334975c0f \
     --hash=sha256:6ea72da3be9b8c82afd3edcf99f2fffbb5076335a5ae4d03248bb5b6c3eae78a
-fsspec==2024.5.0 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:1d021b0b0f933e3b3029ed808eb400c08ba101ca2de4b3483fbc9ca23fcee94a \
-    --hash=sha256:e0fdbc446d67e182f49a70b82cf7889028a63588fde6b222521f10937b2b670c
+fsspec==2026.6.0 ; python_version >= "3.10" and python_version < "4.0" \
+    --hash=sha256:02e0b71817df9b2169dc30a16832045764def1191b43dcff5bb85bdee212d2a1 \
+    --hash=sha256:f5bac145310fe30e16e1471bd6840b2d990d609e872251d7e674241822abf01a
 groq==0.8.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:37ceb2f706bd516d0bfcac8e89048a24b375172987a0d6bd9efb521c54f6deff \
     --hash=sha256:f5e4e892d45001241a930db451e633ca1f0007e3f749deaa5d7360062fcd61e3
